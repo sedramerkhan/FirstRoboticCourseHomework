@@ -1,0 +1,5 @@
+robot1,active,80
+robot2,inactive,30
+robot3,active,95
+robot4,active,65
+robot5,inactive,20
