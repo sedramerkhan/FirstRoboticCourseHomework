@@ -14,5 +14,5 @@ I built this idea starting from what I know about LEGO robotics and ultrasonic s
 6. **Navigating without a map:** Taking real-time values from the sensor and controlling velocity and direction helps the robot navigate without a map.
 7. **Continuously updating decisions:** It takes data in real time and updates decisions in real time as the robot moves.
 
-# Flow Chart
-![System Architecture Diagram](assets/system-diagram.png)
+## Flow Chart
+![System Architecture Diagram](FlowChart.jpeg)
